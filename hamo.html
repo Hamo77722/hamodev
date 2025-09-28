@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VuePress - Demo Site</title>
+  <link href="https://unpkg.com/vue@3/dist/vue.global.prod.js" rel="preload" as="script">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #2c3e50;
+    }
+    header {
+      background: #667eea;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #667eea;
+      font-weight: bold;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    h1, h2 {
+      color: #333;
+    }
+    pre {
+      background: #2d3748;
+      color: #e2e8f0;
+      padding: 1rem;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 VuePress</h1>
+    <p>Vue-powered static site generator. Simple, powerful, and performant.</p>
+  </header>
+
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#examples">Examples</a>
+    <a href="#getting-started">Get Started</a>
+    <a href="#docs">Docs</a>
+  </nav>
+
+  <main id="app">
+    <section id="features">
+      <h2>✨ Why Choose VuePress?</h2>
+      <ul>
+        <li>⚡ Lightning fast pre-rendered pages</li>
+        <li>🎨 Vue-powered, use Vue components in Markdown</li>
+        <li>📱 Mobile optimized and responsive</li>
+        <li>📝 Markdown-centered content</li>
+        <li>🔍 SEO friendly</li>
+      </ul>
+    </section>
+
+    <section id="examples">
+      <h2>💻 Example Config</h2>
+      <pre><code>// docs/.vuepress/config.js
+export default {
+  title: 'My Awesome Site',
+  description: 'Built with VuePress',
+  themeConfig: {
+    nav: [
+      { text: 'Home', link: '/' },
+      { text: 'Guide', link: '/guide/' }
+    ],
+    sidebar: 'auto'
+  }
+}</code></pre>
+    </section>
+
+    <section id="getting-started">
+      <h2>🚀 Getting Started</h2>
+      <pre><code># Install VuePress
+npm install -D vuepress@next
+
+# Create your first page
+echo '# Hello VuePress' > docs/README.md
+
+# Start dev server
+npx vuepress dev docs</code></pre>
+    </section>
+
+    <section id="docs">
+      <h2>📖 Documentation & Resources</h2>
+      <ul>
+        <li>Quick Start Guide</li>
+        <li>Configuration Options</li>
+        <li>Theming Guide</li>
+        <li>Plugin Development</li>
+        <li>Deployment Guide</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 VuePress. Built with ❤️ by the Vue.js team.</p>
+  </footer>
+</body>
+</html>
